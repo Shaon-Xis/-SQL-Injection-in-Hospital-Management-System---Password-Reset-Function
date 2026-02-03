@@ -10,7 +10,7 @@
 | **Vulnerability Type** | SQL Injection (SQLi) / Authentication Bypass |
 | **Vulnerable File** | `/hospital/hms/forgot-password.php` |
 | **Severity** | **Critical** (Allows admin password reset without login) |
-| **Reporter** | Zou Yan |
+| **Reporter** | yan1451 |
 | **Date** | 2026-01-31 |
 
 ---
